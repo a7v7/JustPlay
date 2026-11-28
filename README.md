@@ -60,6 +60,10 @@ This produces `build/release/justplay.exe` and `build/release/justplayw.exe`. Th
 - Paths longer than 260 characters aren't supported.
 - No pause, seek or volume control. Press Ctrl+C to quit.
 
+## See also
+
+[JustCount](https://github.com/a7v7/JustCount), JustPlay's cousin. Give it a click track and it tells you the BPM.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
